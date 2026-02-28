@@ -1,0 +1,75 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechPulse</title>
+    <link rel="stylesheet" href="{% static 'tools/style.css' %}">
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+        }
+
+        nav {
+            background-color: #111827;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 80%;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h1, h2 {
+            color: #111827;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            background: #2563eb;
+            color: white;
+            padding: 6px 12px;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/admin/">Admin</a>
+</nav>
+
+<div class="container">
+    <div style="background:#111; padding:15px;">
+    <div style="width:90%; margin:auto; color:white; font-weight:bold;">
+        TechPulse – AI Tools Directory
+    </div>
+</div>
+    {% block content %}
+    {% endblock %}
+</div>
+<footer style="margin-top:50px; padding:20px; text-align:center; background:#f0f0f0;">
+    © 2026 TechPulse | Built with Django
+</footer>
+</body>
+</html>
